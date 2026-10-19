@@ -351,10 +351,16 @@ footer {
   }
   .toast.show { opacity: 1; }
   .hidden-input {
-    position: absolute;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
     opacity: 0;
-    pointer-events: none;
-    height: 0;
+    background: transparent;
+    border: 0;
+    z-index: 1;
   }
 </style>
 </head>
