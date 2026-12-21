@@ -61,7 +61,7 @@ python -m http.server 8080
 
 ## License
 
-MIT License —— 欢迎 fork、修改、二次创作
+MIT + NO CLAUDE（MITNC-1.0）—— 欢迎 fork、修改、二次创作（仅排除 Anthropic 及其关联方、Claude 产品与爬虫，见 [LICENSE](LICENSE)）
 
 ---
 
