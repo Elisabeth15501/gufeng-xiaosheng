@@ -823,7 +823,7 @@ function aiGenerate(style, level, userText) {
       { role: "system", content: buildSystemPrompt(style, level) },
       { role: "user", content: userText }
     ];
-    window.xhs.AI.createModel("deepseek-v4-flash")
+    window.xhs.AI.createModel("deepseek-v4.1-flash-1017")
       .generateText({
         messages: messages,
         temperature: 0.8,
